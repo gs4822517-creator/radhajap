@@ -1,0 +1,87 @@
+body {
+  margin: 0;
+  height: 100vh;
+  font-family: "Poppins", sans-serif;
+  background: radial-gradient(circle, #0f2027, #203a43, #2c5364);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  font-family: Arial, sans-serif;
+  color: white;
+}
+
+.container {
+  text-align: center;
+  width: 100%;
+  max-width: 420px;
+}
+
+h1 {
+  margin-bottom: 10px;
+  color: #ffcc70;
+}
+
+.timer {
+  font-size: 18px;
+  opacity: 0.9;
+  margin-bottom: 20px;
+}
+
+.circle-wrapper {
+  position: relative;
+  width: 240px;
+  height: 240px;
+  background: #1e90ff;
+  border-radius: 50%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  margin: 20px auto;
+  cursor: pointer;
+  box-shadow: 0 0 30px #00bfff;
+  transition: 0.15s;
+}
+
+.count {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  font-size: 48px;
+  font-weight: bold;
+}
+
+.cards {
+  display: flex;
+  justify-content: space-between;
+  margin-top: 30px;
+}
+
+.card {
+  background: rgba(255, 255, 255, 0.1);
+  padding: 15px;
+  border-radius: 12px;
+  width: 30%;
+  font-size: 14px;
+}
+
+.card span {
+  font-size: 20px;
+  font-weight: bold;
+  color: #ffcc70;
+}
+
+button {
+  margin-top: 15px;
+  padding: 12px 35px;
+  font-size: 16px;
+  border-radius: 25px;
+  border: none;
+  background: #ffcc00;
+  color: black;
+  cursor: pointer;
+  box-shadow: 0 0 15px #ffd54f;
+}
+button:active {
+  transform: scale(0.95);
+}

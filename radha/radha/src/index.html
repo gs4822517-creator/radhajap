@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="hi">
+
+<head>
+  <meta charset="UTF-8">
+  <title>Radha Naam Jap</title>
+</head>
+
+<body>
+
+  <div class="container">
+
+    <h1>🕉️ राधा नाम जप</h1>
+
+    <div class="timer" id="timer">00:00:00</div>
+
+    <div class="circle-wrapper" onclick="increaseCount()">
+      <svg width="240" height="240">
+        <circle cx="120" cy="120" r="105" stroke="#e6e6e6" stroke-width="12" fill="none" />
+        <circle id="progress" cx="120" cy="120" r="105" stroke="#ff8c00" stroke-width="12" fill="none" stroke-dasharray="659" stroke-dashoffset="659" stroke-linecap="round" />
+      </svg>
+      <div class="count" id="count">0</div>
+    </div>
+
+    <div class="cards">
+      <div class="card">📿 Malas<br><span id="malas">0</span></div>
+      <div class="card">🔢 Total<br><span id="total">0</span></div>
+      <div class="card">📅 Today<br><span id="today">0</span></div>
+    </div>
+    <button id="resetBtn">Reset</button>
+  </div>
+  </div>
+
+  </div>
+
+</body>
+
+</html>
